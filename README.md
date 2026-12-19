@@ -2,7 +2,7 @@
 
 ICS554 Natural Language Processing, Ashesi University. NLP Group 1: Michael Boadi, Joseph Etse, Alice Kara-Acquah, Bernard Marfo, Eric Sunu.
 
-**Live platform:** https://34-78-38-126.sslip.io (each build spends real Claude credit, about $0.20)
+**Live platform:** shut down on 19 December 2026, after the project ended ([decision 0064](docs/decisions/0064-shut-down-the-live-platform.md)). It ran at https://34-78-38-126.sslip.io, so links to that address in this repo no longer open. [`web/setup_server.sh`](web/setup_server.sh) sets it up again on a new server, once its `HOST` line is changed.
 
 A non-developer describes a backend in plain words, for example "I run a car dealership and need to track my cars, sales and profit". A coding agent asks up to 3 questions and shows a plan for them to approve. It then writes a FastAPI backend with a SQLite database and tests it in a locked Docker sandbox. Finally, it publishes the backend at a public link with a `/docs` page listing its endpoints. The client can send a message during the build, and the agent takes it in.
 

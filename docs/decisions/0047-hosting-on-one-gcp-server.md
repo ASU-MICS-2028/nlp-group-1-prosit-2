@@ -1,6 +1,6 @@
 # 0047. Host everything on one GCP server, each backend at its own path
 
-- Status: Accepted
+- Status: Superseded by 0064
 - Date: 2026-11-05
 - Decided by: Joseph (2026-11-06)
 
