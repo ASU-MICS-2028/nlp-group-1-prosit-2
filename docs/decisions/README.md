@@ -53,7 +53,7 @@ Statuses: `Proposed` (suggested, not yet signed off), `Accepted`, `Superseded by
 | [0044](0044-one-agent-not-a-split.md) | One agent that asks questions, not a Planner / Builder / Tester split | Proposed | 2026-11-04 |
 | [0045](0045-changes-edit-the-existing-app.md) | A requested change edits the existing app instead of rebuilding it | Proposed | 2026-11-04 |
 | [0046](0046-opus-default-qwen-only-with-search.md) | Opus is the agent's default model; the local Qwen is used only with recipe search | Proposed | 2026-11-04 |
-| [0047](0047-hosting-on-one-gcp-server.md) | Host everything on one GCP server, each backend at its own path | Accepted | 2026-11-05 |
+| [0047](0047-hosting-on-one-gcp-server.md) | Host everything on one GCP server, each backend at its own path | Superseded by 0064 | 2026-11-05 |
 | [0048](0048-agent-session.md) | One session object carries a client from request to live link | Accepted | 2026-11-06 |
 | [0049](0049-small-live-platform-first.md) | Put a small platform online first; Michael improves it live | Accepted | 2026-11-06 |
 | [0050](0050-everyone-works-at-once.md) | Everyone works at the same time; the README lists each person's tasks | Accepted | 2026-11-06 |
@@ -70,6 +70,7 @@ Statuses: `Proposed` (suggested, not yet signed off), `Accepted`, `Superseded by
 | [0061](0061-play-back-a-saved-session.md) | Play back a saved session through the real page | Proposed | 2026-11-11 |
 | [0062](0062-joseph-finishes-stages-4-and-6.md) | Joseph finishes the open tasks of stages 4 and 6 | Accepted | 2026-11-12 |
 | [0063](0063-main-holds-only-what-the-platform-runs.md) | Main holds only what the platform runs; the experiments live at a tag | Accepted | 2026-11-15 |
+| [0064](0064-shut-down-the-live-platform.md) | Shut down the live platform | Accepted | 2026-12-19 |
 <!-- DECISIONS:END -->
 
 ## Open questions
