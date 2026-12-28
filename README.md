@@ -79,5 +79,5 @@ The public server is set up with [`web/setup_server.sh`](web/setup_server.sh).
 - **Every choice was tested against its alternatives.** Each comparison is logged in [`learnings/`](learnings/README.md), with the numbers and the options that lost. Each decision has a record in [`docs/decisions/`](docs/decisions/README.md).
 - **Every result is saved** in [`eval/results/`](eval/results/README.md) (decision 0051). If it is not there, it is not in the report.
 - **One owner per workstream:** W1 Alice (agent), W2 Bernard (tools and sandbox), W3 Michael (page design), W4 Joseph (benchmark, recipe search, live platform), W5 Eric (integration and report). Merges go through pull requests.
-- **This repo is public.** It holds no API keys or personal details, and raw transcripts are never committed: only summaries go in [`knowledge/lectures/`](knowledge/lectures/README.md).
+- **This repo is public.** It holds no API keys or personal details, and raw transcripts are never committed.
 - Coding assistants working here: see [`AGENTS.md`](AGENTS.md).
