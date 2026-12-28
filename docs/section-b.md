@@ -6,7 +6,7 @@ Code: https://github.com/ASU-MICS-2028/nlp-group-1-prosit-2
 
 ## 1 Approach
 
-**The problem.** Mesora asked for a platform that lets non-developers build backend APIs. A backend stores data and answers requests; its API is the fixed set of requests it accepts, each one an endpoint such as `POST /events`. Lecture 8 set the bar: a working backend that we host, with a real database, its link and endpoints, and an agent that takes follow-up messages during a build (knowledge/assignment.md).
+**The problem.** Mesora asked for a platform that lets non-developers build backend APIs. A backend stores data and answers requests; its API is the fixed set of requests it accepts, each one an endpoint such as `POST /events`. Lecture 8 set the bar: a working backend that we host, with a real database, its link and endpoints, and an agent that takes follow-up messages during a build.
 
 **Our answer.** The client describes a backend in plain words. An LLM coding agent asks up to 3 questions (W1 row 7) and shows a plan for approval. It then writes a FastAPI app that stores data in SQLite, tests it with pytest inside a locked Docker sandbox, and publishes it at a public link.
 
@@ -71,7 +71,7 @@ flowchart TD
 
 **Agent design (W1).** Four system prompts scored between 86.5% and 88.5%, too close to separate (W1 row 1). An independent checker passed 15 of 15 apps first time, so extra repair rounds changed nothing and are off (decision 0040). The failing apps were not broken: they read the request differently from the hidden tests. Questions fix that: on the vague school task, Opus asked about the grading scale, and the task went from 3 of 12 tests to 12 of 12 (W1 rows 6 and 7). A Planner, Builder and Tester split locked in a design before any code was tried, and its Tester's repairs ran 0 times (W4 row 51, decision 0044).
 
-**Recipe search (W4).** The instructor expected dense retrieval, so a choice of BM25 would need defending with numbers (knowledge/assignment.md). BM25 ranks recipes by shared words; dense search compares meanings as lists of numbers (embeddings). On 111 labelled questions, MiniLM put the right recipe in the top 3 most often, and the agent reads 3 (W4 rows 23 and 24, decision 0037).
+**Recipe search (W4).** The instructor expected dense retrieval, so a choice of BM25 would need defending with numbers. BM25 ranks recipes by shared words; dense search compares meanings as lists of numbers (embeddings). On 111 labelled questions, MiniLM put the right recipe in the top 3 most often, and the agent reads 3 (W4 rows 23 and 24, decision 0037).
 
 ![](section-b-figures/fig4_retrieval.png)
 
